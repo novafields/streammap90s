@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "psychologist-analyst": {
+      "source": "rysweet/amplihack",
+      "sourceType": "github",
+      "skillPath": "skills/psychologist-analyst/SKILL.md",
+      "computedHash": "4b8cffb974156dc1170aebfba9bc6b4ea4bcac889eb433647448506db7f5516b"
+    }
+  }
+}
